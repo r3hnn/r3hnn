@@ -1,7 +1,9 @@
 # 👋 Hi, I'm Mohammed Rehaan Shaikh
 
 🎓 BSc (Hons) Data Science and Analytics student
+
 📍 Jain (Deemed-to-be University), Bangalore, India
+
 📌 Currently in 2nd Semester
 
 ---
