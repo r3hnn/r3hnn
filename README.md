@@ -20,7 +20,7 @@ I’m particularly interested in combining analytical thinking with practical to
 
 * Pandas & NumPy (data manipulation)
 * Matplotlib (data visualization)
-* PostgreSQL & MS SQL Server (databases)
+* NoSQL MongoDB, PostgreSQL, MySQL & MS SQL Server (databases)
 * R (Statistics)
 * Power BI & Tableau (dashboards & reporting)
 
@@ -31,7 +31,7 @@ I’m particularly interested in combining analytical thinking with practical to
 * **Languages:** Python, R, SQL
 * **Libraries:** Pandas, NumPy, Matplotlib
 * **Tools:** Power BI, Tableau
-* **Databases:** PostgreSQL, MS SQL Server
+* **Databases:** PostgreSQL, MS SQL Server, MySQL, NoSQL MongoDB
 
 ---
 
